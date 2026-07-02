@@ -64,4 +64,15 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   Mitchell (a analogia do pai que deixa o filho seguir a própria vida) é só
   contexto e não é reproduzida.
 
+- **Cap. 10:** as perguntas do original ("Can you…?") foram recastadas como
+  afirmações doutrinais, em conformidade com o tom impessoal (nunca segunda pessoa
+  exortativa). *concentrate your chi [vital energy]* → **sopro vital** (glossário),
+  evitando "energia". *by letting events take their course* traduz o literal
+  "tornando-se a fêmea": não se acrescenta nota, pois a receptividade já é tornada
+  explícita na própria prosa ("o não-agir toma a forma da receptividade"), tal como
+  o cap. 6 absorveu o feminino sem nota. *supreme virtue* (Te) → **virtude
+  suprema** (glossário), a eficácia do não-agir, não virtude moral. As notas do
+  Mitchell (Conrad-Da'oud sobre o corpo do recém-nascido, Ramana Maharshi sobre a
+  realidade) são só contexto e não são reproduzidas.
+
 (Preencher durante a geração/calibração.)

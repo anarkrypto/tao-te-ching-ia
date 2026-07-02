@@ -72,6 +72,22 @@ Convenção: cada verbete traz **como traduzir/tratar** e **o que evitar**.
 - Manter literal. Par que designa a totalidade do cosmos manifestado, cuja
   origem é o inominável.
 
+## sopro vital (chi)
+
+- Traduzir *chi / vital energy* por **sopro vital**, não "energia".
+- Sentido: o princípio vital que se concentra e se conserva; concentrá-lo é
+  recuperar a flexibilidade e a integridade da condição primeira (o recém-nascido).
+- Evitar: "energia", "vibração" e o registro místico vago vetado no glossário.
+
+## virtude suprema (Te)
+
+- Traduzir *supreme virtue* (Te) por **virtude suprema**.
+- Sentido: a eficácia própria de quem age em conformidade com o Tao — gerar sem
+  possuir, agir sem esperar recompensa, conduzir sem controlar. Ligada a
+  [[não-agir (wu wei)]].
+- Evitar: lê-la como **virtude moral** no sentido corrente (mérito, bondade,
+  dever); aqui designa a potência realizadora do não-agir, não uma qualidade ética.
+
 ## quietude (serenity / serenidade)
 
 - Traduzir *serenity* por **quietude**, entendida como o **estado que resulta
