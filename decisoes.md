@@ -164,4 +164,21 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   ready* despersonalizado ("quando a morte chega, encontra-a preparado"). Nenhum
   termo novo a fixar no glossário.
 
+- **Cap. 18:** o capítulo foi lido em sua tese única — as virtudes nomeadas
+  (*goodness and piety*, *cleverness and knowledge*, *filial piety*, *patriotism*)
+  **não são progresso, mas sintoma de perda**: só se destacam e passam a ser
+  proclamadas quando a conformidade natural ao Tao já se desfez. A estrutura foi
+  desdobrada com o recurso "não X, mas Y" ("não é sinal de progresso, e sim a marca
+  de uma perda"; "não é um ganho, mas o sintoma de uma falta"), na linha do estilo
+  aprovado. O sentido da nota do Mitchell — quando o Tao é esquecido, age-se por
+  **regras, não pelo coração** — foi absorvido de modo sóbrio ("uma regra que veio
+  ocupar o lugar daquilo que antes fluía por si mesmo"), sem reproduzir seus
+  exemplos (Jó, Little Jack Horner, o diálogo Jayata/Vasubandu) nem seu registro
+  informal. *the body's intelligence declines* → "declina a inteligência natural —
+  a que age em acordo com as coisas sem sobre elas calcular", ligando a espontânea
+  conformidade ao princípio ao eixo do [[não-agir (wu wei)]] e contrapondo-a à
+  *astúcia e ao saber deliberado* (*cleverness and knowledge*). Mantêm-se literais
+  *piedade filial* e *patriotismo* como as virtudes que só nascem da desordem que
+  as antecede. Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
