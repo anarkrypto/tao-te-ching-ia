@@ -515,4 +515,28 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   duplicava o "não impõe um plano prévio" da mesma frase (mesmos cortes de doublets
   dos caps. 34, 36, 39, 40, 41 e 43). Nenhum termo novo a fixar no glossário.
 
+- **Cap. 46:** as imagens modernas da fonte (*factories*, *trucks and tractors*,
+  *warheads*) foram vertidas de modo abstrato — "recursos… para a vida e para o
+  cultivo" vs. "as armas com que se prepara a destruição" —, evitando o anacronismo
+  do vocabulário industrial e bélico, na linha do cap. 32 (que evitou "electron");
+  o contraste paz/cultivo vs. guerra/armamento é preservado como veículo do
+  pensamento. *A country in harmony with / counter to the Tao* foi lido no eixo
+  [[não-agir (wu wei)]] / agir forçado — a ordem nasce de seguir o princípio, o
+  conflito de forçar contra ele (caps. 3 e 32, no plano do governo) —, e o ponto
+  foi ancorado em "a diferença não está na força… mas na direção que ela toma".
+  *no greater wrong than preparing to defend yourself / no greater misfortune than
+  having an enemy* desdobrado em cadeia causal (o medo → a prontidão defensiva →
+  o inimigo que se temia) e resolvido com "não X, mas Y": o inimigo não pertence
+  ao princípio, mas nasce da separação que o medo estabelece — uma distinção feita
+  ao olhar as coisas, não algo nelas (caps. 2 e 27). *Whoever can see through all
+  fear will always be safe* ligado a [[o eu (self)]] (cap. 13): o medo prende-se ao
+  eu particular que teme perder-se; reconhecê-lo por ilusão é não ter de que se
+  defender. Na revisão cortou-se o re-arrolamento final do 1º parágrafo ("onde se
+  segue o princípio, essa força alimenta a ordem; onde se força contra ele, alimenta
+  o conflito"), que repetia o contraste cultivo/guerra já enunciado, contra a regra
+  de economia (mesmos cortes dos caps. 44 e 45); conservou-se apenas o ancoramento
+  "na direção que ela toma, conforme se ponha em acordo com o princípio ou se volte
+  contra ele". A nota do Mitchell (Roosevelt, "nothing to fear but fear itself") é
+  só contexto e não é reproduzida. Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
