@@ -351,4 +351,28 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   da fonte e duplicava o tema do 2º parágrafo (tudo retorna ao princípio), contra a
   regra de economia. Nenhum termo novo a fixar no glossário.
 
+- **Cap. 36:** *the subtle perception of the way things are* → "o discernimento
+  sutil da natureza das coisas". A série de reversões (*shrink/expand,
+  eliminate/flourish, take/be given*) foi lida **não como astúcia ou estratégia de
+  manipulação**, mas como o reconhecimento da lei do retorno — cada coisa, levada
+  ao extremo, converte-se no seu contrário —, na linha do jogo dos opostos do cap.
+  2 (cada termo nasce do seu oposto); usou-se o recurso "não X, mas Y". A nota do
+  Mitchell (defeitos de caráter que definham quando admitidos na consciência;
+  Blake, "the road of excess leads to the palace of wisdom") é só contexto e não é
+  reproduzida. *The soft overcomes the hard / the slow overcomes the fast* →
+  **o maleável prevalece sobre o rígido / o lento sobre o veloz**, lido não como
+  fraqueza, mas como conformidade ao princípio e eficácia do [[não-agir (wu wei)]]
+  (o que cede não se quebra; o que não se apressa acompanha o curso das coisas).
+  *Let your workings remain a mystery. Just show people the results* foi recastado
+  de modo impessoal (sem segunda pessoa), na linha dos caps. 10, 13–16, 20, 22, 23,
+  26 e 32, com o Sábio por sujeito; evitou-se traduzir *mystery* por **Mistério**
+  para não conflar com o termo técnico [[o Mistério (xuan)]] — usou-se "permanece
+  oculto" —, tal como o cap. 16 evitou verter *wonder* por Mistério. Na revisão
+  cortou-se a frase final "não expõe os próprios meios nem reclama para si a obra,
+  como aquele que realiza sem se apropriar": "não expõe os próprios meios"
+  duplicava "o modo como opera permanece oculto", e o "reclamar para si a obra"
+  importava o tema do não reter (caps. 2 e 22), ausente da fonte deste capítulo,
+  contra a regra de economia (mesmo corte feito no cap. 34). Nenhum termo novo a
+  fixar no glossário.
+
 (Preencher durante a geração/calibração.)
