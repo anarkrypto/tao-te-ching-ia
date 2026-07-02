@@ -39,5 +39,12 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
 
 ## Decisões tomadas por capítulo
 
+- **Cap. 4:** *older than God* → "mais antigo que qualquer origem que se possa
+  nomear, anterior mesmo àquilo que se chamaria o primeiro dos seres". Evita-se
+  "Deus" no sentido pessoal (conforme o glossário): o ponto é que o Tao antecede
+  toda origem determinada, inclusive a instância que se pudesse nomear como
+  primeira. A nota do Mitchell ("não há Deus quando não há nada senão Deus") não
+  é reproduzida.
+
 (Preencher durante a geração/calibração — ex.: "Cap. 6: manter 'Grande Mãe'
 como figura do princípio como origem, não como divindade feminina.")

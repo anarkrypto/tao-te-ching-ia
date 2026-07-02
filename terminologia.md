@@ -52,6 +52,13 @@ Convenção: cada verbete traz **como traduzir/tratar** e **o que evitar**.
   origem única sob nomes distintos. "O Mistério dos mistérios": o portal de toda
   manifestação.
 
+## vazio (o vazio eterno)
+
+- Tratar como **vazio** no sentido de **indeterminado pleno**, não de nada
+  estéril: o princípio que, por não se ter fixado em forma alguma, contém todas
+  as possibilidades e pode dar origem a todas as formas.
+- Evitar: "nada", "vácuo", leitura niilista ou de mera ausência.
+
 ## céu e terra
 
 - Manter literal. Par que designa a totalidade do cosmos manifestado, cuja
