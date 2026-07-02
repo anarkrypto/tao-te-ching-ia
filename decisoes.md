@@ -419,4 +419,26 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   é a força, mas o ceder", contra a regra de economia (mesmos cortes dos caps. 34,
   36 e 39). Nenhum termo novo a fixar no glossário.
 
+- **Cap. 41:** *superior / average / foolish man* conservados como os três modos de
+  ouvir do Tao; o riso do tolo (*If he didn't laugh, it wouldn't be the Tao*) foi
+  desdobrado em afirmação doutrinal — o Tao contraria as medidas de quem julga pelas
+  aparências e por isso lhe parece irrisório —, na linha do "não se pauta por essas
+  medidas" do cap. 20. A série de paradoxos (*path into the light seems dark… true
+  power seems weak… greatest love seems indifferent*) foi conservada como veículo e
+  resolvida com o recurso "não X, mas Y" ("não porque lhe falte algo, mas porque
+  excede as distinções pelas quais o vulgo a mede"), na linha dos caps. 2, 20 e 22
+  (a aparência do contrário nasce das distinções feitas ao olhar, não do princípio).
+  *true power* → **verdadeira potência**, na linha do cap. 33, glosada por "nada
+  força" ([[não-agir (wu wei)]]). *the greatest love seems indifferent* → absorvido
+  o sentido da nota do Mitchell (*it has no preferences*) em "não prefere nem rejeita
+  coisa alguma", em eco ao "sem preferir uma e rejeitar outra" dos caps. 12 e 27,
+  sem reproduzir os exemplos da nota (o bom pai, Jesus de Nazaré, o sol e a chuva
+  sobre justos e injustos). *The Tao is nowhere to be found. Yet it nourishes and
+  completes all things* desdobrado com a razão do princípio ("não é uma coisa entre
+  as coisas: não tem forma nem lugar que se possa apontar") e fechado em "gera e
+  completa tudo sem jamais se mostrar", ligando as duas frases da fonte. Na revisão
+  cortou-se o doublet "meio persuadido e meio incrédulo", que apenas repetia "oscila
+  entre a crença e a dúvida", contra a regra de economia (mesmos cortes dos caps. 34,
+  36, 39 e 40). Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
