@@ -46,5 +46,13 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   primeira. A nota do Mitchell ("não há Deus quando não há nada senão Deus") não
   é reproduzida.
 
-(Preencher durante a geração/calibração — ex.: "Cap. 6: manter 'Grande Mãe'
-como figura do princípio como origem, não como divindade feminina.")
+- **Cap. 6:** *Great Mother* → manter **"Grande Mãe"** como figura do princípio
+  enquanto origem que gera, nunca como divindade feminina. A nota do Mitchell
+  (espírito do vale, fêmea misteriosa, portão raiz do céu e da terra; Chu Hsi
+  sobre o feminino que recebe e cria) é **só contexto** e não é reproduzida: o
+  sentido — receptividade geradora do princípio — foi absorvido na prosa, sem
+  seção de notas. *always present within you / use it any way you want* foi
+  despersonalizado ("presente em tudo o que dele procede", "por mais que dele se
+  faça uso"), evitando a segunda pessoa.
+
+(Preencher durante a geração/calibração.)

@@ -59,6 +59,14 @@ Convenção: cada verbete traz **como traduzir/tratar** e **o que evitar**.
   as possibilidades e pode dar origem a todas as formas.
 - Evitar: "nada", "vácuo", leitura niilista ou de mera ausência.
 
+## Grande Mãe
+
+- Manter **Grande Mãe** como figura do princípio enquanto **origem que gera** —
+  aquilo que, sendo receptivo, tudo faz nascer. Ligada aos eixos origem /
+  multiplicidade e ao [[vazio]] como indeterminado pleno.
+- Evitar: lê-la como **divindade feminina** ou deusa; o feminino aqui designa a
+  receptividade geradora do princípio, não uma pessoa divina.
+
 ## céu e terra
 
 - Manter literal. Par que designa a totalidade do cosmos manifestado, cuja
