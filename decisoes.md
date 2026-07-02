@@ -695,4 +695,29 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   enunciado (mesmos cortes de doublet/re-arrolamento dos caps. 44, 45, 46, 47, 57,
   59 e 61). Nenhum termo novo a fixar no glossário.
 
+- **Cap. 69:** capítulo lido no eixo [[não-agir (wu wei)]] / agir forçado, no plano
+  do conflito. O dito dos generais (*rather than make the first move… advance an
+  inch / retreat a yard*) e o *going forward without advancing, pushing back without
+  using weapons* foram desdobrados e glosados com o recurso "não X, mas Y" — "não a
+  inércia de quem se omite, mas o não-agir de quem não opõe a força à força, cedendo
+  em vez de forçar" —, afastando a leitura quietista vetada em [[não-agir (wu wei)]].
+  *underestimating your enemy* → **menosprezar o adversário**: seguindo a nota do
+  Mitchell (*if you need a word, use "opponent"*), preferiu-se **adversário** a
+  "inimigo" — escolha de termo, não reprodução da nota, que não é reproduzida.
+  *thinking that he is evil* foi lido na linha dos caps. 2, 27 e 46: o "mau" é
+  distinção feita ao olhar as coisas, não algo que pertença ao princípio; julgar o
+  outro mau traça uma **separação**. *you destroy your three treasures* ligado aos
+  **três tesouros** do cap. 67, com a **compaixão** por [[compaixão (compassion)]] —
+  "não opor a si o eu particular" ([[o eu (self)]]) —, e não como emoção. *become an
+  enemy yourself* → "ao fazer do outro um inimigo, faz-se inimigo ele próprio",
+  máxima que já esgota a linha da fonte. Na revisão cortou-se o fecho do §2 "o
+  adversário que combate é a sombra da divisão que ele mesmo lançou": (1) fazia
+  doublet com "faz-se inimigo ele próprio", contra a regra de economia; (2) importava
+  a imagem da **sombra**, que pertence à fonte do cap. 61 (*the shadow that he
+  himself casts*) e não a esta — mesmo tratamento de imagem/tema importado dos caps.
+  39, 40, 43, 46, 57, 59 e 61. *the victory will go to the one that knows how to
+  yield* → desdobrado com "não X, mas Y" ("não cabe à que mais se impõe, mas à que
+  sabe ceder"), com **ceder** na linha do cap. 40 e em eco ao "não opõe a força à
+  força" do §1. Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
