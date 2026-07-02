@@ -245,4 +245,25 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   corpo. O fecho *everything will fall into place* → "tudo encontra, por si, o seu
   lugar", em eco ao fecho do cap. 3. Nenhum termo novo a fixar no glossário.
 
+- **Cap. 26:** *The heavy is the root of the light / The unmoved is the source of
+  all movement* foi lido no eixo **o imutável / a mudança**: o **pesado** e o
+  **imóvel** como o centro estável — a **raiz** — de que procede o que é leve e
+  móvel e ao qual este permanece ligado, na linha do eixo origem / manifestação.
+  *travels all day without leaving home* conservado como veículo do não perder o
+  centro em meio à ação (o Sábio age e percorre o mundo sem se afastar da raiz).
+  *she stays serenely in herself* → "permanece em si, na **quietude**"
+  (glossário): quietude como estado que resulta do não-apego ao centro, não como
+  meta a buscar, na linha dos caps. 9 e 16. *Why should the lord of the country
+  flit about like a fool?* recastado como afirmação doutrinal impessoal (não
+  convém a quem governa deixar-se levar ao sabor de cada solicitação), sem
+  pergunta retórica nem exclamação, na linha dos caps. 10, 13, 14 e 20. As duas
+  frases em segunda pessoa (*If you let yourself be blown to and fro… If you let
+  restlessness move you…*) foram convertidas em enunciado impessoal ("deixar-se
+  arrastar… é perder o contato com a raiz… ceder à inquietação é perder-se de
+  si"), sem "você", ligando *who you are* ao [[o eu (self)]] — perder-se de si é
+  perder o próprio fundo, não deixar de conquistar uma identidade. A nota do
+  Mitchell (imperturbável em meio à alegria, à raiva ou ao pesar) é só contexto e
+  não é reproduzida: absorveu-se o sentido — o centro que não se altera — sem seu
+  registro psicológico. Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
