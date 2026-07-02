@@ -121,6 +121,19 @@ Convenção: cada verbete traz **como traduzir/tratar** e **o que evitar**.
 - Evitar: "paz" e "serenidade" como estado interior a conquistar; leitura de
   autoajuda. Ligada a [[não-agir (wu wei)]] e ao "não reter" do cap. 2.
 
+## compaixão (compassion)
+
+- Traduzir *compassion* por **compaixão** quando o próprio poema a nomeia (cap.
+  67, um dos três tesouros, ao lado da simplicidade e da paciência).
+- Sentido: não brandura sentimental nem afeto, mas o **não opor a si o eu
+  particular** — desfeita a separação entre um eu e os outros, reconciliam-se em
+  si todos os seres. A divisão amigo/inimigo é distinção feita ao olhar, não algo
+  que pertença ao princípio. Ligada a [[o eu (self)]], a [[não-agir (wu wei)]] e
+  ao "sem preferir uma e rejeitar outra" (caps. 12, 27, 41).
+- Evitar: lê-la como emoção, piedade sentimental ou benevolência moral — o
+  registro emotivo vetado no glossário. Onde *compassion* surge como palavra
+  avulsa, e não como termo do poema, despi-la do registro emotivo (cap. 39).
+
 ---
 
 ## Eixos conceituais recorrentes (para dar clareza metafísica)
