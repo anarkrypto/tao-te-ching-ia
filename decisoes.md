@@ -539,4 +539,25 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   contra ele". A nota do Mitchell (Roosevelt, "nothing to fear but fear itself") é
   só contexto e não é reproduzida. Nenhum termo novo a fixar no glossário.
 
+- **Cap. 47:** as imagens da porta e da janela (*without opening your door… without
+  looking out your window*) foram conservadas como veículo, recastadas de modo
+  impessoal (sem segunda pessoa), na linha dos caps. 10, 13–16, 20, 22, 23, 26, 32,
+  36, 44 e 45. *you can open your heart to the world* foi despido do registro emotivo
+  ("heart") e vertido em "conhecer o mundo", ancorado no eixo unidade / multiplicidade:
+  não é preciso percorrer o exterior porque tudo procede de um mesmo princípio, e
+  conhecê-lo é conhecer a natureza de tudo quanto dele deriva. O contraste central foi
+  desdobrado com o recurso "não X, mas Y" ("não se ganha percorrendo o mundo exterior…
+  mas voltando-se para a origem única"). A nota do Mitchell (*The more you know without
+  knowing yourself*) foi absorvida de modo sóbrio — "conhecer muitas coisas sem conhecer
+  aquilo de que se procede" —, transpondo o "yourself" para o conhecimento da origem
+  (na linha do cap. 33, que leu o conhecer-se como voltar-se à raiz) e evitando a
+  psicologização; a nota não é reproduzida. *The Master arrives without leaving, sees
+  the light without looking, achieves without doing a thing* foi ligado ao
+  [[não-agir (wu wei)]] e fechado com a máxima "por nada forçar, nada deixa por fazer"
+  (fecho dos caps. 43 e 45), com a glosa "não que se abstenha de agir" para afastar a
+  leitura quietista. Na revisão fundiram-se as duas frases do 2º parágrafo, que
+  diziam o mesmo (o saber disperso que se afasta da raiz), numa só, contra a regra de
+  economia (mesmos cortes de doublets dos caps. 34, 36, 39, 40, 41, 43, 44 e 45).
+  Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
