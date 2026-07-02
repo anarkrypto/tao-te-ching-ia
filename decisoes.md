@@ -109,4 +109,19 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   nota do Mitchell ("Bravo! Bravissimo!"; "the outer mirrors the inner") é só
   contexto e não é reproduzida.
 
+- **Cap. 14:** *it returns to the realm of nothing* → "retorna ao **indeterminado**":
+  o "nada" aqui é o indeterminado pleno, não o vácuo estéril, na linha dos verbetes
+  [[vazio]] e [[ser / não-ser]]; evita-se "nada"/"vácuo" e a leitura niilista.
+  *You can't know it, but you can be it, at ease in your own life* → recastado de
+  modo impessoal ("não se pode conhecê-lo… pode-se, porém, ser ele… nele repousar…
+  no próprio curso da vida"), sem segunda pessoa, na linha dos caps. 10 e 13; o
+  contraste conhecer/ser é explicitado — conhecer é distinguir e determinar, e o
+  Tao está antes de toda distinção. *Above, it isn't bright. Below, it isn't dark*
+  foi desdobrado com a razão do princípio ("porque escapa às distinções que se
+  aplicam às coisas"), em registro impessoal (sem "aplicamos"). *Just realize where
+  you come from: this is the essence of wisdom* → "reconhecer aquilo de que se
+  procede, a origem inominável… é a essência da sabedoria", ligado ao eixo origem /
+  manifestação. A nota do Mitchell ("está diante dos olhos") é só contexto e não é
+  reproduzida. Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
