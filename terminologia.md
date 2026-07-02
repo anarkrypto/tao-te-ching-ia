@@ -99,6 +99,19 @@ Convenção: cada verbete traz **como traduzir/tratar** e **o que evitar**.
   princípio, está além dessa oposição.
 - Evitar: ler o não-ser como niilismo, mero vácuo ou negação.
 
+## o eu (self)
+
+- Traduzir *self* por **o eu**, entendido como **o eu particular** — a instância
+  limitada a que se prendem esperança e medo, aquilo a que se supõe que algo pode
+  advir ou faltar.
+- Sentido: desfazer o apego ao eu (não tomar "o eu como eu") é a condição do não
+  temer; enquanto se toma a posição, a estima ou a sorte como suporte do eu, o
+  apoio está sempre fora de si. Ligado a [[desejo / ausência de desejo]] (aspiração
+  particular) e a [[não-agir (wu wei)]].
+- Evitar: ler como "personalidade", "ego" no sentido psicológico, ou "identidade"
+  no registro moderno; aqui designa a suposição de um centro particular separado do
+  todo, não uma instância psíquica.
+
 ## quietude (serenity / serenidade)
 
 - Traduzir *serenity* por **quietude**, entendida como o **estado que resulta

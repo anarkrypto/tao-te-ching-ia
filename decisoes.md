@@ -99,4 +99,14 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   absorvido de modo sóbrio em "sem preferir uma e rejeitar outra", sem reproduzir
   seus exemplos nem seu tom. Nenhum termo novo a fixar no glossário.
 
+- **Cap. 13:** *self* → **o eu** (o eu particular; ver glossário), a instância a
+  que se prendem esperança e medo. As perguntas do original (*What does it mean
+  that…?*) foram recastadas como afirmações doutrinais ("Dizer que… significa
+  que…"), em conformidade com o tom impessoal (nunca segunda pessoa), na linha do
+  cap. 10. *Have faith in the way things are* → **"confiar no curso natural das
+  coisas"**, evitando o registro motivacional de "ter fé": trata-se da conformidade
+  ao princípio própria do [[não-agir (wu wei)]], não de uma disposição afetiva. A
+  nota do Mitchell ("Bravo! Bravissimo!"; "the outer mirrors the inner") é só
+  contexto e não é reproduzida.
+
 (Preencher durante a geração/calibração.)
