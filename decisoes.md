@@ -671,4 +671,28 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   intromete nos assuntos alheios" da mesma frase (mesmos cortes de re-arrolamento
   dos caps. 44, 45 e 46). Nenhum termo novo a fixar no glossário.
 
+- **Cap. 65:** o capítulo foi lido no eixo [[não-agir (wu wei)]] / agir forçado no
+  plano do governo (caps. 3, 32, 46, 57, 58, 59 e 61): governa-se conduzindo ao
+  **não-saber**, não instruindo com mais saber. *taught them to not-know* →
+  **não-saber** (cap. 20), com o recurso "não X, mas Y" e a glosa "Não que o
+  quisessem manter na ignorância": absorve-se o sentido da nota do Mitchell
+  (*Don't-know Mind / Beginner's Mind*, fresco, aberto, fértil) como o
+  desprender-se da falsa certeza — não como ignorância —, sem reproduzir a nota
+  nem o seu registro. *people are difficult to guide* desdobrado com a razão do
+  princípio ("quem supõe saber opõe os seus juízos ao curso das coisas"), ligando
+  a dificuldade de conduzir à oposição ao curso das coisas ([[não-agir (wu wei)]]).
+  *avoid being clever or rich* recastado de modo impessoal ("a arte de governar não
+  se aprende…", sem segunda pessoa, na linha dos caps. 10, 13–16, 20, 22, 23, 26,
+  32, 36, 44, 45, 47 e 57), com **astúcia** (cleverness, caps. 18 e 57) glosada por
+  "que calcula" e **riqueza** por "desejo de acumular" ([[desejo / ausência de
+  desejo]], caps. 33 e 44). *way back to their own true nature* → "reconduz cada um
+  à sua verdadeira natureza, àquilo que era na origem", ancorando o "back" no eixo
+  origem / manifestação. Na revisão cortaram-se dois doublets: (1) "de quem julga
+  possuir as respostas" na glosa de não-saber, que antecipava e duplicava "quem
+  supõe saber" da frase seguinte; (2) "quem quer conduzir os outros deve evitar
+  tanto o saber que calcula quanto o desejo de acumular", que apenas reafirmava
+  "não se aprende pela astúcia nem pela riqueza" — fundiu-se termo+glosa num só
+  enunciado (mesmos cortes de doublet/re-arrolamento dos caps. 44, 45, 46, 47, 57,
+  59 e 61). Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
