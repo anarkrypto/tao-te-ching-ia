@@ -461,4 +461,34 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   A nota do Mitchell é só contexto e não é reproduzida. Nenhum termo novo a fixar no
   glossário.
 
+- **Cap. 44:** as três perguntas do original (*Fame or integrity… Money or
+  happiness… Success or failure: which is more…?*) foram recastadas como afirmação
+  doutrinal impessoal, sem segunda pessoa nem pergunta retórica, na linha dos caps.
+  10, 13–16, 20, 22, 23, 26, 32 e 36. O sentido foi lido no eixo **exterior e
+  contingente / o que pertence a si mesmo** (cap. 33): fama, dinheiro, êxito e o seu
+  reverso são o que "igualmente se pode ganhar e perder", ao passo que a integridade
+  e o contentamento são próprios de si; por isso "a própria comparação já
+  desencaminha" — as distinções pelas quais se pesa uma coisa contra a outra são
+  feitas ao olhar as coisas, não pertencem ao princípio (caps. 2, 20 e 27).
+  *happiness* e *be content* foram vertidos por **contentamento** / *contentar-se*,
+  evitando o registro emotivo de "felicidade"; o contentamento é lido como ausência
+  de **aspiração particular** ([[desejo / ausência de desejo]]) e como o "conhecer o
+  limite" / "ter o bastante" do cap. 33, não como estado afetivo a buscar. *If you
+  look to others for fulfillment, you will never truly be fulfilled* → desdobrado com
+  "o apoio está então sempre fora de si", em eco direto ao [[o eu (self)]] do cap. 13
+  (enquanto o suporte do eu está fora, nunca se satisfaz). *rejoice in the way things
+  are* → "conforma-se ao curso natural das coisas" (cap. 13), evitando o registro
+  emotivo de "rejoice" e ancorando no [[não-agir (wu wei)]]. Na revisão cortaram-se
+  dois excessos: (1) o re-arrolamento dos itens ("a fama, o dinheiro, o êxito e o seu
+  reverso"), que apenas repetia a lista da 1ª frase, contra a regra de economia; (2)
+  "sem opor a vontade ao que advém", que duplicava "conforma-se ao curso natural das
+  coisas" e ecoava a nota do Mitchell (*the Master accepts whatever comes to him*) —
+  mesmo tratamento de vazamento da nota dos caps. 27, 39, 41 e 43. *When you realize
+  there is nothing lacking, the whole world belongs to you* → recastado sem segunda
+  pessoa e desdobrado com "não X, mas Y" ("não porque o possua, mas porque nada mais
+  tem a buscar fora de si"), ligado ao "não reter" do cap. 2. A nota do Mitchell
+  (render-se ao Tao; usar a fama com integridade, o dinheiro como energia pura; êxito
+  e fracasso igualmente irrelevantes) é só contexto e não é reproduzida. Nenhum termo
+  novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
