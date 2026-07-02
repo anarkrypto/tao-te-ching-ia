@@ -720,4 +720,33 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   sabe ceder"), com **ceder** na linha do cap. 40 e em eco ao "não opõe a força à
   força" do §1. Nenhum termo novo a fixar no glossário.
 
+- **Cap. 72:** o capítulo foi lido como a **tese única** de que buscar fora o apoio
+  perdido em si nasce sempre da mesma perda — rompido o acordo com o curso das
+  coisas. *sense of awe* → **reverência diante do mistério**, glosada por "o temor
+  natural ante aquilo que os excede e de que procedem": ligada ao princípio
+  inominável (cap. 1) e não a um sentimento religioso subjetivo, evitando o registro
+  emotivo. *turn to religion* → **religião** lida como o **culto exterior instituído**
+  que vem ocupar o lugar da relação imediata perdida, na linha do cap. 18 ("uma regra
+  que veio ocupar o lugar daquilo que antes fluía por si mesmo"). *no longer trust
+  themselves / depend upon authority* ligado a [[o eu (self)]] e aos caps. 13 e 44
+  (enquanto o suporte se busca fora, "o apoio está sempre fora de si") e ao "confiar
+  no curso natural das coisas" do cap. 13. *the Master steps back* → "o Sábio
+  **recolhe-se** e não se faz autoridade", desdobrado como o não impor-se do
+  [[não-agir (wu wei)]] (caps. 17, 45, 57) e o desprendimento do cap. 9; *won't be
+  confused* → não se desencaminhar tomando-o por apoio. *teaches without a teaching /
+  nothing to learn* → "ensina sem ensinar… nada há a aprender — há, antes, a
+  **desaprender**": absorve o sentido da nota (*they just need to unlearn*) sem
+  reproduzi-la, na linha do **não-saber** dos caps. 20, 65 e 71 (desprender-se da
+  falsa certeza) e do "reconduz cada um à sua verdadeira natureza" do cap. 65.
+  A nota do Mitchell (não agir como guru ou messias, apontar cada um ao seu "messias
+  interior") é só contexto e não é reproduzida. Na revisão cortaram-se dois excessos:
+  (1) "entregando a outro o que a cada um caberia" após "depender da autoridade
+  alheia", re-arrolamento da mesma ideia já contida na síntese "busca-se fora o apoio
+  que já não se encontra em si", contra a regra de economia (mesmos cortes de
+  re-arrolamento dos caps. 44, 45, 46, 61 e 65); (2) a glosa "— não se põe como guia
+  nem senhor de quem o segue —", que duplicava "não se faz autoridade" **e** ecoava
+  de leve o *guru or messiah* da nota (vazamento da nota, caps. 27, 43, 46 e 57) —
+  conservou-se "não se faz autoridade", que reancora o termo do 1º parágrafo. Nenhum
+  termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
