@@ -145,4 +145,23 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   nada buscar e nada reter para si… pode acolher todas as coisas"). Nenhum termo
   novo a fixar no glossário.
 
+- **Cap. 16:** *Empty your mind / Let your heart be at peace* → recastado de modo
+  impessoal (sem segunda pessoa exortativa, na linha dos caps. 10, 13, 14 e 15) e
+  desdobrado com o sentido absorvido da nota do Mitchell — esvaziar a mente é
+  **afastar-se** dos pensamentos, não suprimi-los —, evitando a leitura quietista
+  vetada em [[não-agir (wu wei)]]; a nota (o rio e o cisne, o espelho, Lin
+  Ching-hsi, Einstein) é só contexto e não é reproduzida. *Returning to the source
+  is serenity* → "o retorno à origem é a **quietude**" (glossário): quietude como
+  resultado natural, não meta a buscar, na linha do cap. 9; ligado ao eixo origem /
+  manifestação e ao "retorno ao indeterminado" do cap. 14. A série de qualidades
+  (*tolerant, disinterested, amused, kindhearted as a grandmother, dignified as a
+  king*) foi conservada com as imagens concretas (avó, rei) como veículo, mas
+  ancorada na razão do princípio ("porque vê tudo voltar a um mesmo princípio",
+  "porque nada retém como seu"); *disinterested/amused* lidos como **desapego** e
+  **serenidade diante do que acontece**, não como emoção ou humor, evitando a
+  psicologização. *the wonder of the Tao* → "a **profundidade** do Tao", evitando
+  conflar com o termo técnico [[o Mistério (xuan)]]. *when death comes, you are
+  ready* despersonalizado ("quando a morte chega, encontra-a preparado"). Nenhum
+  termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
