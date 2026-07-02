@@ -75,4 +75,14 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   Mitchell (Conrad-Da'oud sobre o corpo do recém-nascido, Ramana Maharshi sobre a
   realidade) são só contexto e não são reproduzidas.
 
+- **Cap. 11:** *being / non-being* → **ser / não-ser** (glossário). O **não-ser**
+  é lido como o **indeterminado** que torna possível toda função — não como
+  ausência ou vácuo —, na linha do verbete [[vazio]] (indeterminado pleno). O
+  fecho de Mitchell (*We work with being, but non-being is what we use*) foi
+  desdobrado em prosa doutrinal e concluído com a máxima curta "o ser só é útil na
+  medida em que dá lugar ao não-ser". Não se acrescentou o número tradicional de
+  raios ("trinta"): a fonte é só o Mitchell, que diz apenas *spokes*. A nota do
+  Mitchell (o verdadeiro mestre/amante/Sábio que nada tem a ensinar, ninguém a
+  amar, lugar algum onde firmar-se) é só contexto e não é reproduzida.
+
 (Preencher durante a geração/calibração.)

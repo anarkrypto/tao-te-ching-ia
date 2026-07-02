@@ -88,6 +88,17 @@ Convenção: cada verbete traz **como traduzir/tratar** e **o que evitar**.
 - Evitar: lê-la como **virtude moral** no sentido corrente (mérito, bondade,
   dever); aqui designa a potência realizadora do não-agir, não uma qualidade ética.
 
+## ser / não-ser (being / non-being)
+
+- Traduzir *being / non-being* por **ser / não-ser**.
+- Sentido: o **não-ser** não é ausência, falta ou nada estéril, mas o
+  **indeterminado** que, por não estar preso a forma alguma, torna possível toda
+  função — o vazio que a forma delimita e abriga. O **ser** é o que tem forma (a
+  matéria, o objeto); é útil na medida em que dá lugar ao não-ser.
+- Ligado a [[vazio (o vazio eterno)]] como indeterminado pleno. O Tao, enquanto
+  princípio, está além dessa oposição.
+- Evitar: ler o não-ser como niilismo, mero vácuo ou negação.
+
 ## quietude (serenity / serenidade)
 
 - Traduzir *serenity* por **quietude**, entendida como o **estado que resulta
