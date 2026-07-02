@@ -375,4 +375,30 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   contra a regra de economia (mesmo corte feito no cap. 34). Nenhum termo novo a
   fixar no glossário.
 
+- **Cap. 39:** o capítulo foi lido no eixo **unidade / multiplicidade** — a ordem
+  natural (céu, terra, os seres) é a plenitude de cada coisa enquanto se conforma ao
+  Tao. *content with the way they are / endlessly repeating themselves, endlessly
+  renewed* foi desdobrado ("cada um contente com a própria natureza, repetindo-se sem
+  cessar e sem cessar se renovando") e fechado com uma frase conclusiva ancorada no
+  próprio "endlessly" ("é nessa repetição que se renova que cada coisa perdura"); na
+  revisão cortou-se "cada coisa dura não por fixar-se numa forma, mas por retornar sem
+  descanso à origem de que procede", que importava o tema *retorno à origem* (caps. 14,
+  16, 32) ausente desta fonte, contra a regra de economia (mesmos cortes dos caps. 34 e
+  36). *When man interferes with the Tao* foi lido como o **agir que força** — o oposto
+  do [[não-agir (wu wei)]] —, com o recurso "não X, mas Y" ("o dano não está no agir,
+  mas no agir que força"); na revisão concentrou-se a ideia de forçar nessa distinção
+  final, evitando a duplicação com a 1ª frase. *The Master views the parts with
+  compassion* foi despido do registro emotivo ("compassion"), vertido como "contempla
+  cada parte sem a separar do conjunto nem rejeitá-la", na linha do "sem preferir uma e
+  rejeitar outra" do cap. 27; *because he understands the whole* ligado ao eixo unidade
+  / multiplicidade. *doesn't glitter like a jewel / as rugged and common as a stone*
+  conservados como veículo do contraste destaque (joia) / humildade (pedra); *lets
+  himself be shaped by the Tao* vem do próprio poema (não da nota do Mitchell sobre o
+  mármore e o escultor, "Hammer and chisel… Ouch", que é só contexto e não é
+  reproduzida). O fecho ligou a humildade a [[o eu (self)]] ("não afirma um eu
+  particular que se sobreponha ao todo") e à conformidade ao princípio; na revisão
+  trocou-se "tem parte na sua permanência" por "se conserva em acordo com ele", evitando
+  importar o tema da permanência (ausente da fonte) e fechando na harmonia com o Tao,
+  tema próprio do capítulo. Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
