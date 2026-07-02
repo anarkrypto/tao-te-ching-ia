@@ -560,4 +560,29 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   economia (mesmos cortes de doublets dos caps. 34, 36, 39, 40, 41, 43, 44 e 45).
   Nenhum termo novo a fixar no glossário.
 
+- **Cap. 57:** o capítulo, em primeira pessoa no original (*I let go of the
+  law…*), foi recastado com **"o Sábio"** por sujeito, em prosa impessoal, na linha
+  dos caps. 10, 13–16, 20, 22, 23, 26, 32, 36, 44, 45 e 47. Lido no eixo
+  [[não-agir (wu wei)]] / agir forçado no plano do governo (caps. 3, 32 e 46): a
+  ordem nasce de seguir o princípio e "deixar ir", o desgoverno de forçar contra
+  ele. *Stop trying to control / Let go of fixed plans and concepts* → "renunciar
+  ao controle… abandonando os planos e os conceitos fixos", com o recurso "não X,
+  mas Y". A série de reversões (*prohibitions/virtue, weapons/security,
+  subsidies/self-reliance*) foi lida como a lei do retorno — a intervenção que força
+  produz o contrário do que busca (caps. 2 e 36) — e resolvida com "O dano não está
+  no agir, mas no agir que força" (eco literal do cap. 39). *serene* →
+  **quietude** (glossário), estado que resulta do não-apego, não meta a buscar
+  (caps. 9, 16 e 26). *I let go of all desire for the common good* → ligado a
+  [[desejo / ausência de desejo]] (aspiração particular): "não é impondo o bem que
+  ele se realiza, mas cessando de o forçar". A imagem da **erva** (*common as
+  grass*) vem do próprio poema e foi conservada como veículo do bem que se difunde
+  por si. Na revisão cortaram-se dois excessos: (1) "como a própria natureza se
+  regula sem que nada lhe seja imposto de fora", que reproduzia a nota do Mitchell
+  (*Just as Nature regulates itself, without any need of our bright ideas*) —
+  vazamento da nota, mesmo tratamento dos caps. 27, 43 e 46, e o poema já dizia "o
+  mundo se ordena por si"; (2) a abertura "toda intervenção que força engendra o
+  contrário do que busca", doublet do fecho "cada medida imposta… desfaz a ordem
+  que pretendia produzir", contra a regra de economia (mesmos cortes dos caps. 34,
+  36, 39 e 40). Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
