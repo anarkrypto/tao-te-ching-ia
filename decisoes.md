@@ -85,4 +85,18 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   Mitchell (o verdadeiro mestre/amante/Sábio que nada tem a ensinar, ninguém a
   amar, lugar algum onde firmar-se) é só contexto e não é reproduzida.
 
+- **Cap. 12:** *Desires wither the heart* → o desejo lido como **aspiração
+  particular** (glossário), a busca dispersa de objetos que consome o coração —
+  não como emoção ou afeto; a leitura da nota do Mitchell (o coração que, largados
+  os desejos, transborda de amor, como o cálice do Salmo 23) **não** é reproduzida,
+  para evitar o registro sentimental. *trusts his inner vision* → **visão
+  interior**, contraposta às solicitações dos sentidos exteriores; o contraste fica
+  explícito na prosa, sem nota. *open as the sky* → conserva-se a imagem do céu
+  como veículo do pensamento, explicando o princípio que ela encerra (a
+  receptividade que, por não se fixar em nada, tem lugar para tudo), na linha do
+  [[vazio]] como indeterminado pleno e do "não reter" do cap. 2. O sentido da nota
+  (refletir o que aparece sem julgar — flor ou lixo, criminoso ou santo) foi
+  absorvido de modo sóbrio em "sem preferir uma e rejeitar outra", sem reproduzir
+  seus exemplos nem seu tom. Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
