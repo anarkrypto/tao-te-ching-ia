@@ -585,4 +585,30 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   que pretendia produzir", contra a regra de economia (mesmos cortes dos caps. 34,
   36, 39 e 40). Nenhum termo novo a fixar no glossário.
 
+- **Cap. 58:** o capítulo foi lido no eixo [[não-agir (wu wei)]] / agir forçado no
+  plano do governo (caps. 3, 32, 46 e 57): o governo tolerante deixa cada coisa
+  seguir a sua natureza; o repressivo força e produz o contrário do que busca.
+  *governed with tolerance / repression* → "tolerante e não força as coisas" ×
+  "repressivo e tudo pretende dirigir"; *comfortable and honest* → "simples e
+  honesto"; *depressed and crafty* → "abatido e ardiloso", evitando o
+  "deprimido" psicológico. *the will to power* → **"a vontade de impor-se"**,
+  evitando o termo filosófico carregado ("vontade de poder"). A série de reversões
+  (*make people happy → misery, make people moral → vice*) foi lida como a lei do
+  retorno — o bem imposto de fora reverte no mal que pretendia evitar (caps. 2, 36
+  e 57) — e resolvida com "O dano não está no agir, mas no agir que força" (eco
+  literal dos caps. 39 e 57). Conservou-se *feliz/desgraça* e *virtuoso/vício* como
+  os pares da fonte: aqui *happiness* designa o bem que o governo **impõe** de fora
+  (não um estado interior a buscar, como o *contentamento* do cap. 44), pelo que
+  não incorre no registro emotivo vetado. A tríade final (*pointed but doesn't
+  pierce / straightforward but supple / radiant but easy on the eyes*) foi
+  conservada com o recurso "X, mas não Y" ("agudo, mas não fere; reto, mas não
+  rígido; luminoso, mas não ofusca") e fechada em "deixa que a ordem nasça por si".
+  A nota do Mitchell (declara ter improvisado a segunda estrofe; o texto original
+  fala da prosperidade que repousa no desastre e do bem que se torna monstruoso) é
+  só contexto e não é reproduzida — embora o tema da reversão do original convirja
+  com o "bem imposto que reverte no mal". Na revisão cortou-se o filler "são os
+  resultados que se alcançam" → "os resultados", firmando o paralelo "mais altos os
+  ideais / mais baixos os resultados", contra a regra de economia. Nenhum termo
+  novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
