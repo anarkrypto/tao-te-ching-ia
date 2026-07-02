@@ -441,4 +441,24 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   entre a crença e a dúvida", contra a regra de economia (mesmos cortes dos caps. 34,
   36, 39 e 40). Nenhum termo novo a fixar no glossário.
 
+- **Cap. 43:** *The gentlest thing overcomes the hardest* → **o mais brando
+  prevalece sobre o mais rígido**, na linha do cap. 36 (o maleável prevalece sobre
+  o rígido) e do cap. 40 (ceder), ligado ao [[não-agir (wu wei)]]. A imagem da
+  água/pedra do rascunho foi **cortada** na revisão: é exatamente o exemplo da nota
+  do Mitchell (*Examples: water and rock, love and hostility*) e não consta do
+  poema-fonte deste capítulo; a formulação abstrata do par brando/rígido já é clara
+  sem ela, e reproduzi-la seria vazamento da nota (mesmo tratamento dos exemplos das
+  notas nos caps. 27, 39 e 41). *That which has no substance enters where there is
+  no space* foi desdobrado com a razão do princípio ("o que não tem forma não
+  encontra limite que o detenha"), no eixo ser / não-ser e [[vazio (o vazio eterno)]]
+  (o incorpóreo que passa onde a forma não passa). Na revisão cortou-se o doublet
+  "e passa onde nenhum corpo passaria", que repetia "penetra onde não parece haver
+  espaço algum", contra a regra de economia (mesmos cortes dos caps. 34, 36, 39, 40
+  e 41). *Teaching without words, performing without actions* → "ensina sem palavras
+  e realiza sem impor a sua ação", desdobrado com o recurso "não X, mas Y" ("não
+  porque se abstenha de agir, mas porque… nada força") para afastar a leitura
+  quietista vetada em [[não-agir (wu wei)]], e fechado no "nada deixa por fazer".
+  A nota do Mitchell é só contexto e não é reproduzida. Nenhum termo novo a fixar no
+  glossário.
+
 (Preencher durante a geração/calibração.)
