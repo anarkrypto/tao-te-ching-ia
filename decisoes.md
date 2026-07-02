@@ -224,4 +224,25 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   espirra) é só contexto e não é reproduzida. Nenhum termo novo a fixar no
   glossário.
 
+- **Cap. 23:** *Express yourself completely, then keep quiet* foi recastado de
+  modo impessoal ("diz-se por inteiro o que há a dizer, e depois se cala"), sem
+  segunda pessoa exortativa, na linha dos caps. 10, 13, 14, 15, 16, 20 e 22. As
+  imagens do vento, da chuva e do sol (*the forces of nature*) foram conservadas
+  como veículo do dar-se por inteiro e não reter (cap. 2), sem ornamento e
+  ancoradas no princípio ("cada coisa é plenamente aquilo que é enquanto dura…
+  sem se reter quando chega o momento de ceder o lugar"). *insight* → **visão
+  interior**, na linha do cap. 12 (a visão que não depende das solicitações
+  exteriores). O tríplice *at one with* (Tao, visão interior, perda) foi lido como
+  a **receptividade** de quem não opõe a vontade ao curso das coisas; a síntese
+  fecha em "coincide com o que é", em eco ao cap. 22 e ligada ao eixo
+  unidade / multiplicidade, evitando psicologização (não se falou em "divisão
+  interior"). *trust your natural responses* → "confiar nas respostas que surgem
+  por si mesmas — não nas que a vontade calcula e impõe": a ação não antecipada
+  nem imposta, própria do [[não-agir (wu wei)]] e do "confiar no curso natural das
+  coisas" (cap. 13), na linha da ação justa que "surge por si mesma" (cap. 15). A
+  nota do Mitchell (*trust the intelligence of the body*) é só contexto; absorve-se
+  o sentido — a resposta natural, não calculada — sem reproduzir a referência ao
+  corpo. O fecho *everything will fall into place* → "tudo encontra, por si, o seu
+  lugar", em eco ao fecho do cap. 3. Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
