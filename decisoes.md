@@ -611,4 +611,33 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   ideais / mais baixos os resultados", contra a regra de economia. Nenhum termo
   novo a fixar no glossário.
 
+- **Cap. 59:** o capítulo foi lido no eixo [[não-agir (wu wei)]] / agir forçado no
+  plano do governo (caps. 3, 32, 46, 57 e 58): governar com **moderação** é não
+  impor às coisas os próprios planos, deixando-as seguir o seu curso. *the mark of
+  a moderate man is freedom from his own ideas* → desdobrado com o recurso "não X,
+  mas Y" ("a moderação não é fraqueza nem omissão, mas o estar livre das próprias
+  ideias"), com a glosa "não é fraqueza nem omissão" para afastar a leitura
+  quietista vetada em [[não-agir (wu wei)]]; *freedom from his own ideas* ligado ao
+  cap. 27 ("não impõe às coisas os seus planos nem as suas opiniões fixas"). A série
+  de símiles (*tolerant like the sky, all-pervading like sunlight, firm like a
+  mountain, supple like a tree in the wind*) foi conservada como veículo, com o céu
+  e o sol ancorados no "sem preferir uma e rejeitar outra" (caps. 12, 27 e 41 — "a
+  tudo acolhe", "ilumina sem escolher o que ilumina") e a árvore no maleável que
+  cede sem se quebrar (caps. 36 e 40). *he has no destination in view / makes use of
+  anything life happens to bring his way* → o não fixar meta (caps. 22 e 45) e o
+  acompanhar o curso das coisas sem forçar do [[não-agir (wu wei)]]. *Because he has
+  let go* → ligado ao "não reter" do cap. 2 (desprendimento, caps. 9 e 44), do qual
+  procede o cuidar do bem do povo "como a mãe cuida do filho" ([[Grande Mãe]] como
+  veículo da receptividade que ampara). A nota do Mitchell (declara ter improvisado;
+  o texto original fala de acumular reserva de *te*, raízes profundas, longa vida e
+  visão duradoura) é só contexto e não é reproduzida. Na revisão cortaram-se dois
+  excessos: (1) "e nada deixa por fazer" após "nada lhe é impossível", que importava
+  o fecho-tag do não-agir (caps. 43, 45 e 47) ausente desta fonte (*Nothing is
+  impossible for him*) e fazia doublet, contra a regra de economia (mesmos cortes
+  dos caps. 40, 41 e 43); (2) "gera e ampara sem possuir, sustenta sem dominar" após
+  a imagem da mãe, que importava a fórmula da virtude suprema (gerar sem possuir —
+  caps. 10, 34 e 51) ausente desta fonte e triplicava o tema do não-reter já
+  enunciado (mesmos cortes dos caps. 34, 39 e 44). Nenhum termo novo a fixar no
+  glossário.
+
 (Preencher durante a geração/calibração.)
