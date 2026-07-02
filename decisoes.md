@@ -124,4 +124,25 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   manifestação. A nota do Mitchell ("está diante dos olhos") é só contexto e não é
   reproduzida. Nenhum termo novo a fixar no glossário.
 
+- **Cap. 15:** as séries de símiles do original (*careful as… alert as… fluid
+  as… receptive as a valley… clear as a glass of water*) foram conservadas como
+  veículo do pensamento, mas organizadas em dois grupos contrastantes — a reserva
+  vigilante (cauteloso, atento, comedido) e a receptividade que cede (fluido,
+  maleável, receptivo, límpido) —, resolvidos na razão do princípio: "vigilância
+  sem tensão e receptividade sem dispersão"; explicita-se que não são posturas
+  calculadas, mas o modo natural de quem se conforma ao Tao. As perguntas do
+  original (*Do you have the patience…? Can you remain unmoving…?*) foram
+  recastadas como afirmações doutrinais, sem segunda pessoa, na linha dos caps.
+  10, 13 e 14. *till the right action arises by itself* → a ação justa que "surge
+  por si mesma" foi lida como o próprio [[não-agir (wu wei)]] — a ação não
+  antecipada nem imposta pela vontade, que segue o curso das coisas. A imagem do
+  lodo/água turva que assenta foi conservada como veículo (a agitação que repousa
+  e por si clareia), sem reproduzir a nota do Mitchell, que interpreta a "lama"
+  como conceitos, juízos e desejos e cita o Mestre Seung Sahn; esse sentido foi
+  absorvido de modo sóbrio, sem exemplos nem koan. *doesn't seek fulfillment* →
+  "não busca plenitude"; o fecho (*not seeking, not expecting, she is present, and
+  can welcome all things*) foi desdobrado e ligado ao "não reter" do cap. 2 ("por
+  nada buscar e nada reter para si… pode acolher todas as coisas"). Nenhum termo
+  novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
