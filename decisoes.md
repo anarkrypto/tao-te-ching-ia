@@ -181,4 +181,30 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   *piedade filial* e *patriotismo* como as virtudes que só nascem da desordem que
   as antecede. Nenhum termo novo a fixar no glossário.
 
+- **Cap. 20:** o capítulo, em primeira pessoa no original ("I alone…"), foi
+  recastado com **"o Sábio"** como sujeito, em prosa impessoal — sem "eu" —, na
+  linha dos caps. 10, 13, 14, 15 e 16, que já converteram perguntas e segunda
+  pessoa em afirmações doutrinais. *Stop thinking, and end your problems* →
+  "cessar o pensamento que calcula e divide": não é apelo motivacional a "parar de
+  pensar", mas a cessação do pensamento discriminador que fabrica as oposições
+  (sim/não, êxito/fracasso), na linha do cap. 2 — as distinções são feitas ao
+  olhar as coisas, não pertencem ao princípio. O *How ridiculous!* foi absorvido
+  sem exclamação ("já não se pauta por essas medidas"), conforme a proibição de
+  ênfase. A aparente pobreza do Sábio (nada possuir, ser obscuro, embotado, sem
+  rumo, como um tolo de mente vazia) foi lida com o recurso "não X, mas Y": não é
+  **falta**, mas **desprendimento** — o abandono do [[o eu (self)]] particular e
+  das suas aspirações ([[desejo / ausência de desejo]]). A "obscuridade" foi
+  ligada à do próprio princípio (cap. 1, além do que os sentidos alcançam); o
+  "não-saber", ao não distinguir nem determinar (cap. 14); a "ausência de rumo",
+  ao [[não-agir (wu wei)]]. As imagens da onda e do vento foram conservadas como
+  veículo do seguir o curso das coisas, não da desorientação. *I drink from the
+  Great Mother's breasts* → "bebe do seio da **Grande Mãe**" (glossário): o
+  princípio enquanto origem que gera, nunca divindade feminina; a imagem do seio
+  foi conservada como veículo da receptividade geradora, e o contraste final
+  (plenitude aparente dos outros = dispersão / indigência aparente do Sábio =
+  repouso na fonte única) desdobra o *I am different from ordinary people*. O
+  sentido da nota do Mitchell (Nan-ch'üan: no Tao ilimitado não há lugar para o
+  sim e o não; "erase the blackboard"; Pai-chang) é só contexto e não é
+  reproduzido. Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
