@@ -55,4 +55,13 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   despersonalizado ("presente em tudo o que dele procede", "por mais que dele se
   faça uso"), evitando a segunda pessoa.
 
+- **Cap. 9:** *Do your work, then step back* → "cumprida a obra, o Sábio
+  recolhe-se". Lê-se como **desprendimento** após a ação — na linha do "não reter"
+  do cap. 2 —, e não como recuo passivo ou desinteresse. *The only path to
+  serenity* → "o único caminho para a **quietude**" (ver glossário): evita-se o
+  registro motivacional de "paz/serenidade" como estado a ser buscado; a quietude
+  é o resultado natural do não-apego, enunciado de modo impessoal. A nota do
+  Mitchell (a analogia do pai que deixa o filho seguir a própria vida) é só
+  contexto e não é reproduzida.
+
 (Preencher durante a geração/calibração.)

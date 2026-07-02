@@ -72,6 +72,15 @@ Convenção: cada verbete traz **como traduzir/tratar** e **o que evitar**.
 - Manter literal. Par que designa a totalidade do cosmos manifestado, cuja
   origem é o inominável.
 
+## quietude (serenity / serenidade)
+
+- Traduzir *serenity* por **quietude**, entendida como o **estado que resulta
+  naturalmente do não-apego** — não como meta a ser perseguida.
+- Enunciar de modo impessoal (o desprendimento *é* o caminho para a quietude),
+  nunca no registro motivacional ("encontre a paz", "busque a serenidade").
+- Evitar: "paz" e "serenidade" como estado interior a conquistar; leitura de
+  autoajuda. Ligada a [[não-agir (wu wei)]] e ao "não reter" do cap. 2.
+
 ---
 
 ## Eixos conceituais recorrentes (para dar clareza metafísica)
