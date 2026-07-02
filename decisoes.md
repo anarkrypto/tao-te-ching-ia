@@ -491,4 +491,28 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   e fracasso igualmente irrelevantes) é só contexto e não é reproduzida. Nenhum termo
   novo a fixar no glossário.
 
+- **Cap. 45:** a série de paradoxos (*perfection/imperfect, fullness/empty,
+  straightness/crooked, wisdom/foolish, art/artless*) foi conservada como veículo
+  e resolvida com o recurso "não X, mas Y" ("não porque algo lhe falte, mas porque
+  excede as medidas pelas quais o olhar comum afere as coisas"), na linha exata do
+  cap. 41 ("não porque lhe falte algo, mas porque excede as distinções pelas quais
+  o vulgo a mede") e dos caps. 2, 20 e 22 — a aparência do contrário nasce das
+  distinções feitas ao olhar, não do princípio. *She allows things to happen /
+  shapes events as they come* → o [[não-agir (wu wei)]] e o não antecipar/forçar do
+  cap. 27 ("não impõe às coisas um plano prévio nem as força… acompanhando o curso
+  das coisas"). *She steps out of the way* → "retira-se do caminho e apaga o eu
+  particular" (ver [[o eu (self)]]). *lets the Tao speak for itself* → desdobrado
+  sem segunda pessoa e com "não X, mas Y" ("já não é a sua vontade que se afirma,
+  mas o próprio Tao que age e se diz através dele"), na linha do cap. 22 ("quando é
+  o Tao que vive e age através dele"). O fecho amarra a conduta do Sábio ao "true
+  art seems artless" do 1º parágrafo ("É esta a arte que parece não ter arte") e
+  conclui com a máxima do [[não-agir (wu wei)]] "realizar sem impor e, por nada
+  forçar, nada deixar por fazer" (fecho do cap. 43). A nota do Mitchell (a xícara
+  rachada, o som do trânsito, a atenção como plenitude) é só contexto e não é
+  reproduzida. Na revisão cortaram-se dois excessos: (1) o re-arrolamento dos itens
+  ("o que é perfeito, cheio ou reto"), que repetia a lista já enunciada, contra a
+  regra de economia (mesmo corte do cap. 44); (2) "em vez de o antecipar", que
+  duplicava o "não impõe um plano prévio" da mesma frase (mesmos cortes de doublets
+  dos caps. 34, 36, 39, 40, 41 e 43). Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
