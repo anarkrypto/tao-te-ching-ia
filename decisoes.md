@@ -333,4 +333,22 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   é só contexto: seu sentido foi absorvido na prosa, sem reproduzir-lhe o registro.
   Nenhum termo novo a fixar no glossário.
 
+- **Cap. 34:** *it doesn't create them* → **gerar** (à maneira da origem que faz
+  nascer), contraposto a **produzir/fazer** como um artífice, com o recurso "não X,
+  mas Y", na linha da [[Grande Mãe]] e do [[não-agir (wu wei)]]: gera "sem intenção
+  e sem esforço". A nota do Mitchell (mãe e não artesão, o ato sem plano consciente,
+  "Let there be light") é só contexto e não é reproduzida; seu sentido foi absorvido
+  em "não as produz como um artífice que impõe à matéria um plano deliberado". *humble
+  / great* lidos no par **pequeno / grande**: o mesmo princípio é o menor (oculto no
+  íntimo de tudo, sem se destacar nem reivindicar precedência) e o maior (só ele
+  permanece quando a multiplicidade se desfaz), nos eixos origem / manifestação e o
+  imutável / a mudança. *makes no claim / doesn't hold on to them* → **não reter**
+  (cap. 2), o desprendimento de quem gera sem possuir. *isn't aware of its greatness;
+  thus it is truly great* → ligado a [[o eu (self)]]: não há eu particular que se
+  afirme, e é por não se saber grande que a grandeza é verdadeira, na linha do
+  [[não-agir (wu wei)]]. Na revisão cortou-se a frase "é o mesmo não reter que faz
+  com que nada do que dele procede se perca": introduzia um "nada se perde" ausente
+  da fonte e duplicava o tema do 2º parágrafo (tudo retorna ao princípio), contra a
+  regra de economia. Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
