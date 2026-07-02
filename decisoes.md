@@ -401,4 +401,22 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   importar o tema da permanência (ausente da fonte) e fechando na harmonia com o Tao,
   tema próprio do capítulo. Nenhum termo novo a fixar no glossário.
 
+- **Cap. 40:** *Return is the movement of the Tao* → o **retorno** como movimento
+  próprio do princípio ("tudo o que dele procede a ele torna a voltar"), no eixo
+  origem / manifestação; aqui o retorno é tema da própria fonte, ao contrário do
+  cap. 39, onde foi cortado por ausente. *Yielding is the way of the Tao* →
+  **ceder**, desdobrado com o recurso "não X, mas Y" ("não é a força, mas o ceder")
+  e glosado pelo **maleável** que "por não resistir, não se quebra e acompanha o
+  curso das coisas", na linha do [[não-agir (wu wei)]] e do cap. 36 (o maleável
+  prevalece sobre o rígido). *All things are born of being. Being is born of
+  non-being* lido no verbete [[ser / não-ser]]: o **não-ser** não é ausência nem
+  vazio estéril, mas o **indeterminado** de que toda forma procede. O sentido da
+  nota do Mitchell (*"non-being" means beyond the categories of being and
+  non-being*) foi absorvido em "o princípio anterior à própria oposição entre ser
+  e não-ser — o Tao, que está além de toda determinação" (caps. 1 e 14), sem
+  reproduzir a nota. Na revisão cortou-se o segundo "não X, mas Y" ("não o rígido
+  que se impõe, mas o maleável"), que restava a mesma oposição já enunciada em "não
+  é a força, mas o ceder", contra a regra de economia (mesmos cortes dos caps. 34,
+  36 e 39). Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
