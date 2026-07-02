@@ -314,4 +314,23 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   perguntas doutrinais internas ao raciocínio (não como interpelação exortativa ao
   leitor), e logo resolvidas em afirmação. Nenhum termo novo a fixar no glossário.
 
+- **Cap. 33:** *knowing/mastering others* × *yourself* lidos nos eixos
+  **superior / inferior** e **exterior / interior**: o conhecimento e o domínio
+  voltados para fora atingem o contingente; voltados para dentro, a raiz.
+  Contrapõe-se *strength* (força exercida sobre os outros) a **verdadeira
+  potência** (domínio de si), na linha do [[não-agir (wu wei)]] — quem se domina
+  não precisa impor-se. *If you realize that you have enough, you are truly rich*
+  → riqueza lida como **conhecer o limite** e ausência de **aspiração particular**
+  ([[desejo / ausência de desejo]]), na linha do "saber deter-se" do cap. 32; não
+  como posse material ("não X, mas Y": não quem mais acumula, mas quem reconhece
+  ter o bastante). *stay in the center* → o **centro / a raiz** do cap. 26 (o
+  imutável de que procede a mudança), recastado sem segunda pessoa, na linha dos
+  caps. 10, 13–16, 20, 22, 23 e 26. *embrace death with your whole heart / endure
+  forever* → aceitar a morte como parte do curso natural, sem apego ao
+  [[o eu (self)]] particular; "durar para sempre" lido como **permanência no
+  princípio** (o imutável), não imortalidade pessoal. A nota do Mitchell ("quando
+  me conheço, conheço os outros; quando me domino, não preciso dominar os outros")
+  é só contexto: seu sentido foi absorvido na prosa, sem reproduzir-lhe o registro.
+  Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
