@@ -1,0 +1,66 @@
+# Terminologia (arquivo vivo)
+
+Definições fixas dos termos-chave. Alimentado ao modelo em **toda** geração para
+manter consistência de capítulo a capítulo. Cresce à medida que capítulos são
+processados: ao encontrar um termo novo relevante, registre-o aqui.
+
+Convenção: cada verbete traz **como traduzir/tratar** e **o que evitar**.
+
+---
+
+## Tao
+
+- Manter **Tao** (não reduzir a "caminho" nem a "via").
+- Sentido: o princípio anterior a toda determinação, do qual tudo procede e ao
+  qual tudo retorna; está além da oposição ser/não-ser.
+- Quando o texto distingue o Tao *dizível* do Tao *eterno*: o primeiro já é o
+  princípio entrado no domínio da manifestação; o segundo, o princípio em si,
+  inominável.
+- Evitar: "energia", "força cósmica", "universo", "Deus" (no sentido pessoal).
+
+## nome (nomear / o nomeável / o inominável)
+
+- Manter **nome**.
+- Sentido: aquilo que torna algo distinguível e determinado. Nomear é fazer
+  entrar no domínio da distinção e da forma.
+- O **inominável** é a origem (o princípio antes da determinação); o **nomeável**
+  é a mãe da multiplicidade (o princípio já determinado, origem dos seres).
+
+## dez mil coisas / os dez mil seres
+
+- Pode-se manter **"as dez mil coisas"**, entendida como **a multiplicidade dos
+  seres** — a totalidade do manifestado em sua dispersão.
+- Alternar com "a multiplicidade dos seres" quando isso ler melhor.
+
+## não-agir (wu wei)
+
+- Tratar como **não-agir** ou **ação não-forçada** — não como passividade ou
+  inércia.
+- Sentido: agir em conformidade com o princípio, sem esforço contrário à
+  natureza das coisas; a ação que não força e por isso nada deixa por fazer.
+- Evitar: "não fazer nada", "preguiça", leitura quietista.
+
+## desejo / ausência de desejo
+
+- Sentido: **aspiração particular** vs. **ausência de aspiração particular**.
+- Sem desejo, contempla-se o princípio em sua sutileza (o mistério); com desejo,
+  contempla-se apenas o limite, a fronteira em que o princípio se manifesta.
+
+## o Mistério (xuan)
+
+- Manter **Mistério**. Aquilo que é comum ao inominável e ao nomeável, à sua
+  origem única sob nomes distintos. "O Mistério dos mistérios": o portal de toda
+  manifestação.
+
+## céu e terra
+
+- Manter literal. Par que designa a totalidade do cosmos manifestado, cuja
+  origem é o inominável.
+
+---
+
+## Eixos conceituais recorrentes (para dar clareza metafísica)
+
+princípio / manifestação · unidade / multiplicidade · o imutável / a mudança ·
+o inominável / o nomeável · superior / inferior · necessário / contingente ·
+não-agir / agir forçado.

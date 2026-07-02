@@ -1,0 +1,43 @@
+# Decisões editoriais
+
+Registro das escolhas de tradução/estilo e do porquê. Consultar em caso de
+dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
+
+---
+
+## Fonte e resultado
+
+- Fonte única: versão inglesa de Stephen Mitchell. O resultado é gerado em
+  português a partir dela.
+- **Por quê:** decisão do usuário; uma só base evita conflito entre traduções e
+  dá consistência de sentido.
+
+## A nota do Mitchell é só contexto
+
+- A nota de cada capítulo (comentário pessoal, koans, anedotas) informa a IA
+  sobre o sentido, mas **não** influencia o tom do resultado e não é reproduzida.
+- **Por quê:** o tom da nota é informal; queremos prosa doutrinal sóbria.
+
+## Prosa corrida, não versos
+
+- A versão digestiva é em parágrafos, como um ensaio em prosa sóbria.
+- **Por quê:** decisão do usuário; privilegia a leitura "digerível" sobre a forma
+  poética.
+
+## Densidade acima de comprimento
+
+- Preferir sempre menos palavras. Expandir só para remover obscuridade real.
+- **Por quê:** regra editorial central do projeto.
+
+## Direitos autorais
+
+- Os arquivos `fonte/` (texto e notas do Mitchell) são insumo interno.
+- O resultado em `final/` é versão/paráfrase própria, não reprodução do Mitchell
+  nem cópia de suas notas.
+
+---
+
+## Decisões tomadas por capítulo
+
+(Preencher durante a geração/calibração — ex.: "Cap. 6: manter 'Grande Mãe'
+como figura do princípio como origem, não como divindade feminina.")
