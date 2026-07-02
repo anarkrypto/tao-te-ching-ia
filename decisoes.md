@@ -266,6 +266,32 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   não é reproduzida: absorveu-se o sentido — o centro que não se altera — sem seu
   registro psicológico. Nenhum termo novo a fixar no glossário.
 
+- **Cap. 32:** *Smaller than an electron / it contains uncountable galaxies* foi
+  vertido evitando o anacronismo do vocabulário físico moderno: "menor que a menor
+  das partículas… contém… incontáveis mundos". O sentido da nota do Mitchell
+  (*Neither small nor large. Neither here nor there.*) foi absorvido de modo sóbrio
+  ("não é que seja grande ou pequeno, isto ou aquilo… antes de toda distinção de
+  tamanho e de lugar"), ligado ao cap. 1 (o Tao anterior a toda determinação) e ao
+  cap. 14 (o que escapa às distinções que se aplicam às coisas); a nota não é
+  reproduzida. *The world would become a paradise. All people would be at peace* foi
+  desdobrado sem o registro motivacional vetado ("paraíso"/"paz" como estado a
+  buscar): absorveu-se em "tudo se ordenaria por si", ancorado no
+  [[não-agir (wu wei)]]. *the law would be written in their hearts* → "a lei não
+  precisaria ser escrita, porque já estaria inscrita no íntimo de cada um": conserva-se
+  o contraste conceitual escrita (lei imposta de fora) / inscrita (no íntimo), na
+  linha do "não X, mas Y"; a ordem verdadeira nasce do não-agir, não do que se decreta
+  contra a natureza das coisas. *When you have names and forms, know that they are
+  provisional* foi recastado de modo impessoal (sem segunda pessoa), na linha dos caps.
+  10, 13, 14, 15, 16, 20, 22, 23 e 26, e ligado ao eixo princípio (inominável) /
+  manifestação (onde as coisas se distinguem). *Knowing when to stop, you can avoid
+  any danger* → **saber deter-se / conhecer o limite**: o reconhecimento do termo
+  próprio de toda determinação (nome, forma, instituição), não prudência ou moderação
+  psicológica — o dano nasce de estender a distinção além do seu limite; deter-se a
+  tempo é conformar-se ao princípio, na linha do [[não-agir (wu wei)]] e do "não reter"
+  do cap. 2. *All things end in the Tao as rivers flow into the sea* conservado com a
+  imagem do rio/mar como veículo do retorno da multiplicidade dos seres à origem, no
+  eixo origem / manifestação. Nenhum termo novo a fixar no glossário.
+
 - **Cap. 27:** os três exemplos do original (*good traveler / artist / scientist*)
   foram desdobrados como ilustrações de um mesmo princípio — não antecipar à
   realidade um plano prévio nem forçá-la, mas acompanhar o curso das coisas —,
