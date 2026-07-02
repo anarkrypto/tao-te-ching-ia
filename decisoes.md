@@ -640,4 +640,35 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   enunciado (mesmos cortes dos caps. 34, 39 e 44). Nenhum termo novo a fixar no
   glossário.
 
+- **Cap. 61:** capítulo improvisado por Mitchell (a nota transcreve o texto
+  tradicional — país grande como a parte baixa do rio, o feminino que vence pela
+  tranquilidade, o baixar-se para acolher —, que é só contexto e não é reproduzida).
+  Lido no eixo [[não-agir (wu wei)]] / agir forçado no plano do governo (caps. 3,
+  32, 46, 57, 58 e 59): a grandeza verdadeira está em ocupar a posição mais baixa e
+  não se impor. A imagem do **mar** (*like the sea, all streams run downward into
+  it*) foi conservada como veículo e ancorada no princípio (a posição mais baixa
+  para a qual descem as correntes), na linha da receptividade da [[Grande Mãe]] e do
+  "põe-se abaixo e a tudo acolhe" (caps. 12, 27 e 41). *humility* → **humildade**,
+  glosada com "não como fraqueza" para afastar a leitura quietista vetada em
+  [[não-agir (wu wei)]] (mesma glosa do cap. 59). *Humility means trusting the Tao,
+  thus never needing to be defensive* → "confiar no curso natural das coisas, no
+  próprio Tao" (fórmula do cap. 13), fechando em "quem nele confia não precisa
+  defender-se". *He thinks of his enemy as the shadow that he himself casts* → a
+  imagem da **sombra** conservada como veículo e desdobrada com "não X, mas Y" ("não
+  algo que lhe venha de fora, mas a imagem da divisão que ele mesmo traça ao
+  separar-se dos outros"), lendo o inimigo como distinção feita ao olhar as coisas,
+  não como algo do princípio (caps. 2, 27 e 46). *centered in the Tao* → o
+  **centro / a raiz** dos caps. 26 e 33; *a light to all nations* → "uma luz para
+  todas as outras", ancorada no não-agir ("não é impondo-se às demais que uma nação
+  as conduz… faz-se medida sem se impor", em eco à "medida para todos os seres" do
+  cap. 22). Na revisão cortaram-se dois excessos: (1) o fecho do §2 "É por isso que
+  nada tem a temer nem a defender: o adversário não pertence ao princípio, mas nasce
+  da separação que o próprio **medo** estabelece", que importava o tema do **medo**
+  do cap. 46 (ausente desta fonte) e fazia doublet com o "não precisa defender-se"
+  já dito no §1 — o *never needing to be defensive* pertence à 1ª estrofe, contra a
+  regra de economia; (2) no fecho do §3, "cuidando do que é seu e deixando cada um
+  seguir a sua natureza", que re-arrolava "nutre o seu próprio povo e não se
+  intromete nos assuntos alheios" da mesma frase (mesmos cortes de re-arrolamento
+  dos caps. 44, 45 e 46). Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
