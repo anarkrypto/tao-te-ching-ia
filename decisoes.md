@@ -207,4 +207,21 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   sim e o não; "erase the blackboard"; Pai-chang) é só contexto e não é
   reproduzido. Nenhum termo novo a fixar no glossário.
 
+- **Cap. 22:** a série de paradoxos (*whole/partial, straight/crooked, full/empty,
+  reborn/die, given everything/give everything up*) foi desdobrada e lida não como
+  resignação, mas como **conformidade ao princípio** — o mesmo jogo dos opostos do
+  cap. 2, em que cada termo nasce do seu contrário; ceder ao que parece falta é o
+  caminho da plenitude, não elogio da passividade. *sets an example for all beings*
+  → "medida para todos os seres". *Because he doesn't know who he is* → "por não se
+  firmar num **eu particular**" (ver [[o eu (self)]]): não é ignorância de si, mas
+  ausência de apego a um centro particular; por isso cada um se reconhece nele. As
+  demais orações causais ("por não se exibir…", "por nada ter a provar…", "por não
+  fixar meta…") foram mantidas em registro impessoal e ligadas ao
+  [[não-agir (wu wei)]]. *Only in being lived by the Tao can you be truly yourself*
+  → recastado sem segunda pessoa ("quando é o Tao que vive e age através dele…
+  coincide com aquilo que é"), na linha dos caps. 10, 13, 14, 15, 16 e 20. A nota
+  do Mitchell (Paulo de Tarso, "não eu, mas Cristo em mim"; a anedota do menino que
+  espirra) é só contexto e não é reproduzida. Nenhum termo novo a fixar no
+  glossário.
+
 (Preencher durante a geração/calibração.)
