@@ -266,4 +266,26 @@ dúvida; atualizar quando uma nova decisão for tomada durante a calibração.
   não é reproduzida: absorveu-se o sentido — o centro que não se altera — sem seu
   registro psicológico. Nenhum termo novo a fixar no glossário.
 
+- **Cap. 27:** os três exemplos do original (*good traveler / artist / scientist*)
+  foram desdobrados como ilustrações de um mesmo princípio — não antecipar à
+  realidade um plano prévio nem forçá-la, mas acompanhar o curso das coisas —,
+  ligado ao [[não-agir (wu wei)]] e à receptividade dos caps. 15 e 23; o "libertar-se
+  dos conceitos / abrir-se ao que é" foi lido na linha do não-saber do cap. 20 e do
+  desprender-se do que se julga saber do cap. 3. *embodying the light* → "encarnar a
+  luz", glosado como fazer-se veículo da clareza do princípio "que a tudo ilumina sem
+  escolher o que iluminar", em eco ao "sem preferir uma e rejeitar outra" do cap. 12
+  e ao vazio como indeterminado que "tem lugar para toda forma". *available to all
+  people / doesn't reject anyone / doesn't waste anything* foi ancorado no sentido da
+  nota do Mitchell (não estar apegado às próprias ideias), absorvido na prosa sem
+  reproduzi-la. O par *good man / bad man* foi lido **não como juízo moral**, mas na
+  linha dos caps. 2 e 20: o bem e o mal são distinções feitas ao olhar as coisas, não
+  determinações do princípio; usou-se o recurso "não X, mas Y" ("não se trata de
+  exaltar um e condenar o outro"). *you will get lost* → perder-se **nos juízos que
+  separam o bem do mal** (o sentido que a nota do Mitchell dá — perder-se nos juízos
+  morais, a Árvore do Conhecimento do Bem e do Mal como Árvore da Morte — foi absorvido
+  de modo sóbrio, sem reproduzir a referência bíblica). Conserva-se literal *o grande
+  segredo*. As perguntas do original (*What is a good man but…?*) foram mantidas como
+  perguntas doutrinais internas ao raciocínio (não como interpelação exortativa ao
+  leitor), e logo resolvidas em afirmação. Nenhum termo novo a fixar no glossário.
+
 (Preencher durante a geração/calibração.)
